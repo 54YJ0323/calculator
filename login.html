@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>登录页面</title>
+    <link rel="stylesheet" href="login.css?v=2">
+</head>
+<body>
+    <div class="login-container">
+        <!-- 登录表单 -->
+        <div id="loginSection" class="form-section">
+            <h2>用户登录</h2>
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="loginUsername">用户名</label> <!-- 输入框标签:for 关联到 input 的 id，点击标签会聚焦输入框 -->
+                    <input type="text" id="loginUsername" required placeholder="请输入用户名"><!-- 用户名输入框：type="text"表示文本类型，required 表示必填，placeholder是占位符，表示提示性文字 -->
+                </div>
+                <div class="form-group">
+                    <label for="loginPassword">密码</label>
+                    <input type="password" id="loginPassword" required placeholder="请输入密码">
+                </div>
+                <div class="form-group">
+                    <button type="submit">登录</button>
+                </div>
+                <p class="error-message" id="loginErrorMessage"></p>
+                <p>没有账号？<a href="#" id="showRegisterLink">立即注册</a></p>
+            </form>
+        </div>
+        
+        <!-- 注册表单 -->
+        <div id="registerSection" class="form-section" style="display: none;">
+            <h2>用户注册</h2>
+            <form id="registerForm">
+                <div class="form-group">
+                    <label for="registerUsername">用户名</label>
+                    <input type="text" id="registerUsername" required placeholder="请输入用户名">
+                </div>
+                <div class="form-group">
+                    <label for="registerPassword">密码</label>
+                    <input type="password" id="registerPassword" required placeholder="请输入密码">
+                </div>
+                <div class="form-group">
+                    <label for="confirmPassword">确认密码</label>
+                    <input type="password" id="confirmPassword" required placeholder="请确认密码">
+                </div>
+                <div class="form-group">
+                    <button type="submit">注册</button>
+                </div>
+                <p class="error-message" id="registerErrorMessage"></p>
+                <p>已有账号？<a href="#" id="showLoginLink">返回登录</a></p>
+            </form>
+        </div>
+    </div>
+    <script src="login.js"></script>
+</body>
+</html>
